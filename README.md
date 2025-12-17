@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<!--
+<!--Mechanical Engineering graduate transitioning into Cybersecurity, combining a methodical, process-driven approach with a deep-seated commitment to protecting data privacy and preventing unauthorized access. My core strength lies in applying engineering-grade root-cause analysis to identify network vulnerabilities before they can be exploited. I am driven by the mission of securing organizational infrastructure to ensure business continuity and digital trust. By leveraging my technical foundation in Linux and network security, I aim to help organizations build resilient environments that safeguard both their assets and their people's information.
 **nithinsathyan98/nithinsathyan98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
